@@ -5,7 +5,7 @@
   body {
     margin: 0;
     font-family: Arial, sans-serif;
-    background: #f4f7fb;
+    background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 55%, #22c55e 100%);
     color: #1f2937;
   }
   
@@ -20,15 +20,18 @@
   .card {
     width: 100%;
     max-width: 520px;
-    background: white;
+    background: rgba(255, 255, 255, 0.95);
     padding: 32px;
-    border-radius: 16px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 16px 40px rgba(30, 41, 59, 0.3);
+    backdrop-filter: blur(4px);
   }
   
   h1 {
     margin-top: 0;
     margin-bottom: 8px;
+    color: #0f172a;
   }
   
   p {
@@ -52,9 +55,18 @@
   textarea {
     width: 100%;
     padding: 12px;
-    border: 1px solid #d1d5db;
+    border: 1px solid #cbd5e1;
     border-radius: 10px;
     font-size: 14px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+  }
+
+  input:focus,
+  textarea:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+    background-color: #f8fbff;
   }
   
   button {
@@ -62,11 +74,18 @@
     padding: 14px;
     border: none;
     border-radius: 10px;
-    background: #111827;
+    background: linear-gradient(90deg, #f97316 0%, #ef4444 50%, #ec4899 100%);
     color: white;
     font-size: 15px;
     font-weight: 600;
     cursor: pointer;
+    transition: transform 0.15s ease, box-shadow 0.15s ease, filter 0.15s ease;
+  }
+
+  button:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 10px 24px rgba(236, 72, 153, 0.35);
+    filter: saturate(1.08);
   }
   
   button:disabled {
@@ -78,4 +97,6 @@
     margin-top: 16px;
     font-size: 14px;
     min-height: 20px;
+    font-weight: 600;
+    color: #1d4ed8;
   }
